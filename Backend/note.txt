@@ -1,0 +1,37 @@
+npm init -y
+ npm i express nodemon mongoose jsonwebtoken  dotenv  bcryptjs
+ "type" :"module"
+
+ then try to connect database >
+ 
+
+
+
+
+
+ bcryptjs method> 
+         const hashedPassword = await bcrypt.hash(password , 10)  
+         then
+         password:hashedPassword
+
+
+
+
+(1) userController > register korte  thunder client a  >  http://localhost:3000/api/v1/user/register  then 
+   select Body then paste       > {
+                        "firstName":"Bappsy",
+                        "lastName":"Hasans",
+                        "email":"bapib2073@gmail.com",
+                        "password":"bappy0s175950752627"
+                        }
+then send post request 
+
+
+(2) userController > verification korte Thunder client a > http://localhost:3000/api/v1/user/verify   then
+select   HTTP Headers     then value > Bearer token    //akhane value te Bearer space then token paste
+ then send post request  korle email verify hoya jabe  
+
+
+(3) userController > reVerification korte Thunder client email deye check korte pare a > http://localhost:3000/api/v1/user/reVerify   then  select Body raw, POST request by email > {
+                                      "email":"bapib2073@gmail.com"
+                                       }
